@@ -49,8 +49,11 @@ TIP: One good way to check out a selection is to hit the zoom key. Simply hit ".
 Now let us link the level to the frame node by making the frame node a parent of the level. 
 Begin by selecting your cube then using SHIFT+LEFT MOUSE CLICK in the scene or simply click cube in the and then SHIFT+LEFT MOUSE CLICK in the object list.
 Remember that...
+
 ![](https://i.imgur.com/E2Lg03L.png) = Parent
+
 ![](https://i.imgur.com/mzOppV7.png) = Child
+
 The last object selected will always be the parent.
 Now hit the hotkey CTRL+P and select Object. Your steps should look something like this.
 
