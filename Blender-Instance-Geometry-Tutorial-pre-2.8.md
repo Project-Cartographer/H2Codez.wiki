@@ -28,7 +28,7 @@ The second step is to make sure your object is properly sealed as it will still 
 Your third and final step is to then name the object properly. The naming of instance geo starts with the % and your object name. Our object will be called spire so it will become %spire.
 Your scene should look something like this.
 
-http://i.imgur.com/ntmzVBT.png
+![](http://i.imgur.com/ntmzVBT.png)
 
 Now we want multiple copies of this mesh all over our map so let us create linked duplicates of our object. Go into object mode and select your %spire object then hit duplicate linked. You will now get a cloned object and you will notice that when you go into edit mode that it selects both of the objects.
 Any changes you make to either of them will be transferred across all instances in your scene. If you have already made a duplicate of an object without linking them then you can do this by first selecting the object you want to turn into an instance and the object you want to link it to.
@@ -37,7 +37,7 @@ Now that you have finished placing your instance geometry you should properly na
 For recap you start by naming an object %(Object name) and calling the instances %(Object name used previously)xx. You should start with 01 and then go from there.
 When you are done it should look like this image.
 
-http://i.imgur.com/d9AkfuQ.png
+![](http://i.imgur.com/d9AkfuQ.png)
 
 Your work here is done. You can now use this knowledge to create instance geometry for your Halo 2 maps. You can move on for now but this last section will show you the benefits of such methods. I have exported to files here.
 One has instance geometry properly set up and the other does not. They are named tutorial and tutorial20 respectably. While not a huge difference due to the simplicity of our map you can already see the difference in the exported ASS files.
