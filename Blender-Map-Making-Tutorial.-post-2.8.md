@@ -1,6 +1,6 @@
 http://www.h2maps.net/Tools/PC/Export%20Scripts/Halo_Export.7z -> Export scripts for your 3D modeling software of choice.
 https://www.blender.org/ -> The Blender modeling program itself.
-https://mega.nz/#!oodATZiI!cmQx44g8ghK2XOts8qHo-iDYcwydiIKBRZqW4_RM19s -> The end product of this tutorial for Blender for you to examine and compare.
+https://mega.nz/#!NkUi1A5R!Vh53XXavIu2v2Eguu0y2bIR9NOZ0pK8vRoPUGKfuPZs -> The end product of this tutorial for Blender for you to examine and compare.
 
 https://mega.nz/#!Fo0kRBwL!RHAZkPfnt0oTa0bmHO1Y_it1hltZqaG8wp0LIaz5aeg -> Spartan model that should be to scale with the ingame player.
 
