@@ -11,7 +11,7 @@ We will begin by mimicking the map building section of the help tutorial that co
 
 Start Blender and you should see your Scene which should look something like this at start by default.
 
-https://i.imgur.com/faM4uLm.png
+![](https://i.imgur.com/faM4uLm.png)
 
 This will be the space where we begin the work for our map in Blender. 
 From here you can delete the cube by selecting it with LEFT MOUSE CLICK or selecting everything by hitting A and deselecting everything by hitting A twice rapidly on your keyboard then hitting X and selecting the prompt to delete.
